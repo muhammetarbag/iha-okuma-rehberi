@@ -75,7 +75,7 @@ footer{padding:26px 0 40px;font-size:15px;overflow-wrap:anywhere}
   <p>Bu ana dizin, GNSS kesintisi veya görsel bozulma altında İHA konum, hareket yönü (yaw) ve belirsizlik/kovaryans kalibrasyonunu ele alan <strong>10 sıralı yayın rehberi</strong> ile <strong>1 ek okuma (GO-SLAM)</strong> rehberini tek çatı altında toplar. Her kartta okuma sırası, temel konu ve kaynak erişim kapsamı (<em>Tam metin</em> veya <em>Özet</em>) açıkça belirtilir.</p>
   <div class="stats">
     <div><strong>11</strong>Toplam etkileşimli rehber</div>
-    <div><strong>9 / 2</strong>Tam metin / Özet kapsam</div>
+    <div><strong>10 / 1</strong>Tam metin / Özet kapsam</div>
     <div><strong>1–10 + Ek</strong>Önerilen okuma sırası</div>
     <div><strong id="progOut">0 / 11</strong>Tamamlanan okuma</div>
   </div>
@@ -86,8 +86,8 @@ footer{padding:26px 0 40px;font-size:15px;overflow-wrap:anywhere}
   <h2>Okuma sırasına göre tüm rehberler</h2>
   <div class="filters" role="group" aria-label="Rehber filtresi">
     <button type="button" data-f="all" aria-pressed="true">Tümü (11)</button>
-    <button type="button" data-f="full">Tam metin (9)</button>
-    <button type="button" data-f="ozet">Özet (2)</button>
+    <button type="button" data-f="full">Tam metin (10)</button>
+    <button type="button" data-f="ozet">Özet (1)</button>
     <button type="button" data-f="unc">Belirsizlik &amp; Kovaryans</button>
     <button type="button" data-f="ft">Hata Toleransı &amp; Hibrit VIO</button>
   </div>
@@ -104,7 +104,7 @@ footer{padding:26px 0 40px;font-size:15px;overflow-wrap:anywhere}
 </section>
 
 <footer>
-  <strong>Kullanım Notu:</strong> Bu ana sayfa tüm rehberlere tek noktadan erişim sağlar; yerel Türkçe çeviri PDF dosyaları çalışma makinesinde saklanır. <em>Özet</em> etiketli rehberlerde (05 ve 08) tam metne erişilemediği için hiçbir sayısal sonuç uydurulmamış, yalnızca doğrulanmış özet ve genel teori tabanlı eğitsel deneyler sunulmuştur.
+  <strong>Kullanım Notu:</strong> Bu ana sayfa tüm rehberlere tek noktadan erişim sağlar; yerel Türkçe çeviri PDF dosyaları çalışma makinesinde saklanır. <em>Özet</em> etiketli rehberde (05) tam metne erişilemediği için hiçbir sayısal sonuç uydurulmamış, yalnızca doğrulanmış özet ve genel teori tabanlı eğitsel deneyler sunulmuştur.
 </footer>
 </main>
 
@@ -175,11 +175,11 @@ const guides=[
     url:'https://muhammetarbag.github.io/gru-kf-vio-rehberi/'
   },
   {
-    id:'ft-msf-drone', order:'Sıra 08', sort:8, scope:'ozet', scopeLbl:'Özet', tags:['ft'],
+    id:'ft-msf-drone', order:'Sıra 08', sort:8, scope:'full', scopeLbl:'Tam metin', tags:['ft'],
     title:'FT-MSF Drone · Kentsel Hata Toleranslı Füzyon',
-    sub:'Tabassum vd. (2022) · POSNAV Berlin · Özet rehberi',
-    topic:'Kentsel GNSS multipath/NLOS altında FMEA + hata toleranslı EKF',
-    desc:'Yayın 7’nin öncül bildirisi; ki-kare yenilik testi (FDI) ve FMEA RPN eğitsel laboratuvarları.',
+    sub:'Tabassum vd. (2022) · POSNAV Berlin · Cranfield DSpace (CC BY-NC 4.0)',
+    topic:'Kentsel ortamda FMEA (11 VIO + 5 IMU kipi), ORB+RANSAC ve ESKF VIO',
+    desc:'Yayın 7’nin öncül bildirisi; FMEA arıza tabloları, MATLAB Simulink testi (VO 4,67 m → VIO 0,5974 m RMSE) ve etkileşimli FDI/RPN araçları.',
     url:'https://muhammetarbag.github.io/ft-msf-drone-rehberi/'
   },
   {
